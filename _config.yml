@@ -1,0 +1,9 @@
+title: "Как эффективно учиться — How to Learn"
+description: "Самообразование, критическое мышление, поиск и оценка источников информации, междисциплинарное обучение. Effective self-directed learning and information literacy."
+lang: ru
+url: "https://lanskoykirill.github.io"
+baseurl: "/HowToLearn"
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
